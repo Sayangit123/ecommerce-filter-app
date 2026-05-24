@@ -1,0 +1,417 @@
+@import "tailwindcss";
+
+.app-container {
+  @apply min-h-screen bg-gradient-to-br from-slate-100 via-blue-50 to-indigo-100;
+}
+
+.navbar {
+  @apply bg-slate-950 text-white px-6 lg:px-20 py-4 flex flex-col lg:flex-row gap-5 lg:items-center lg:justify-between shadow-xl sticky top-0 z-50;
+}
+
+.logo-box {
+  @apply flex items-center gap-3;
+}
+
+.logo-icon {
+  @apply w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center text-3xl font-extrabold shadow-lg;
+}
+
+.logo-box h2 {
+  @apply text-2xl font-bold;
+}
+
+.logo-box p {
+  @apply text-xs text-slate-300;
+}
+
+.nav-links {
+  @apply flex flex-wrap gap-6 text-sm font-semibold;
+}
+
+.nav-links li {
+  @apply cursor-pointer hover:text-blue-400 transition;
+}
+
+.nav-actions {
+  @apply flex items-center gap-4;
+}
+
+.nav-actions input {
+  @apply bg-slate-900 border border-slate-700 rounded-full px-5 py-2 outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.nav-actions span {
+  @apply text-2xl cursor-pointer;
+}
+
+.hero-section {
+  @apply mx-4 lg:mx-20 mt-8 bg-white/80 rounded-3xl shadow-lg p-8 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8 border border-white;
+}
+
+.hero-title {
+  @apply text-4xl lg:text-5xl font-extrabold text-slate-950 mb-4;
+}
+
+.hero-subtitle {
+  @apply text-lg text-slate-600 mb-6;
+}
+
+.hero-buttons {
+  @apply flex flex-wrap gap-4;
+}
+
+.hero-buttons span {
+  @apply bg-white border border-slate-200 px-5 py-3 rounded-xl text-blue-600 font-semibold shadow-sm;
+}
+
+.hero-art {
+  @apply relative w-full lg:w-80 h-52 flex items-center justify-center;
+}
+
+.shopping-bag {
+  @apply text-8xl;
+}
+
+.gift-box {
+  @apply absolute left-10 bottom-6 text-5xl;
+}
+
+.discount-tag {
+  @apply absolute right-10 bottom-8 w-16 h-16 bg-orange-500 text-white rounded-2xl rotate-12 flex items-center justify-center text-4xl font-bold;
+}
+
+.content-layout {
+  @apply mx-4 lg:mx-20 mt-6 flex flex-col lg:flex-row gap-6;
+}
+
+.sidebar {
+  @apply w-full lg:w-80 bg-slate-950 text-white p-6 rounded-3xl shadow-2xl h-fit sticky top-28;
+}
+
+.sidebar-header {
+  @apply flex items-center justify-between mb-6;
+}
+
+.sidebar-header h2 {
+  @apply text-2xl font-bold;
+}
+
+.sidebar-header button {
+  @apply text-red-400 hover:text-red-300 font-semibold;
+}
+
+.filter-block {
+  @apply mb-8 border-b border-slate-700 pb-6;
+}
+
+.filter-block h3 {
+  @apply text-blue-300 font-bold mb-4;
+}
+
+.category-label {
+  @apply flex items-center gap-3 bg-slate-900 hover:bg-slate-800 p-3 rounded-xl mb-3 cursor-pointer;
+}
+
+.category-label input {
+  @apply w-4 h-4 accent-blue-500;
+}
+
+.price-range {
+  @apply w-full accent-blue-500;
+}
+
+.price-box {
+  @apply flex justify-between text-sm text-slate-300 mt-3;
+}
+
+.rating-buttons {
+  @apply grid grid-cols-2 gap-3;
+}
+
+.rating-btn {
+  @apply bg-slate-900 hover:bg-slate-800 py-3 rounded-xl font-semibold transition;
+}
+
+.rating-active {
+  @apply bg-blue-600 py-3 rounded-xl font-semibold shadow-lg shadow-blue-500/30;
+}
+
+.product-section {
+  @apply flex-1;
+}
+
+.search-sort-box {
+  @apply bg-white/90 p-4 rounded-3xl shadow-lg mb-5 flex flex-col md:flex-row gap-4 border border-white;
+}
+
+.search-input {
+  @apply flex-1 border border-slate-200 rounded-2xl p-4 outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.sort-select {
+  @apply border border-slate-200 rounded-2xl p-4 bg-white outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.result-info {
+  @apply mb-5 font-semibold text-slate-700;
+}
+
+.result-info span {
+  @apply text-blue-700 font-bold;
+}
+
+.product-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6;
+}
+
+.product-card {
+  @apply bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-slate-100;
+}
+
+.image-box {
+  @apply relative h-56 overflow-hidden;
+}
+
+.image-box img {
+  @apply w-full h-full object-cover hover:scale-110 transition duration-500;
+}
+
+.discount-badge {
+  @apply absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold;
+}
+
+.stock-badge {
+  @apply absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold;
+}
+
+.out-badge {
+  @apply absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-xs font-bold;
+}
+
+.card-body {
+  @apply p-5;
+}
+
+.card-category {
+  @apply text-sm text-blue-600 font-bold mb-2;
+}
+
+.card-title {
+  @apply text-xl font-bold text-slate-900 mb-3;
+}
+
+.rating-line {
+  @apply flex justify-between text-sm text-slate-500 mb-4;
+}
+
+.price-line {
+  @apply flex items-center gap-3 mb-5;
+}
+
+.new-price {
+  @apply text-2xl font-extrabold text-green-600;
+}
+
+.old-price {
+  @apply text-slate-400 line-through;
+}
+
+.details-btn {
+  @apply w-full bg-blue-600 hover:bg-slate-950 text-white py-3 rounded-2xl font-semibold transition;
+}
+
+.no-result {
+  @apply col-span-full bg-white rounded-3xl p-10 text-center shadow;
+}
+
+.no-result h2 {
+  @apply text-2xl font-bold text-slate-800;
+}
+
+.footer {
+  @apply mt-10 bg-slate-950 text-white px-6 lg:px-20 py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8;
+}
+
+.footer h2 {
+  @apply text-3xl font-bold mb-3;
+}
+
+.footer h3 {
+  @apply text-lg font-bold mb-4;
+}
+
+.footer p {
+  @apply text-slate-300 mb-2;
+}
+
+.newsletter {
+  @apply flex mt-4;
+}
+
+.newsletter input {
+  @apply flex-1 bg-slate-900 border border-slate-700 rounded-l-xl px-4 py-3 outline-none;
+}
+
+.newsletter button {
+  @apply bg-blue-600 hover:bg-blue-700 px-5 rounded-r-xl font-semibold;
+}
+
+.nav-links a {
+  @apply hover:text-blue-400 transition;
+}
+
+.nav-links a.active {
+  @apply text-blue-400 border-b-2 border-blue-400 pb-2;
+}
+
+.logo-box {
+  @apply cursor-pointer;
+}
+
+.simple-page {
+  @apply mx-4 lg:mx-20 my-10 bg-white rounded-3xl shadow-lg p-10 min-h-[400px];
+}
+
+.simple-page h1 {
+  @apply text-4xl font-extrabold text-slate-950 mb-4;
+}
+
+.simple-page p {
+  @apply text-slate-600 text-lg;
+}
+
+.details-page {
+  @apply mx-4 lg:mx-20 my-10 bg-white rounded-3xl shadow-xl p-6 lg:p-10 grid grid-cols-1 lg:grid-cols-2 gap-10;
+}
+
+.details-page img {
+  @apply w-full h-[420px] object-cover rounded-3xl;
+}
+
+.details-content {
+  @apply flex flex-col justify-center;
+}
+
+.details-content h1 {
+  @apply text-4xl font-extrabold text-slate-950 mb-4;
+}
+
+.details-content p {
+  @apply text-slate-600 mb-4 leading-7;
+}
+
+.details-rating {
+  @apply text-yellow-500 font-bold;
+}
+
+.available {
+  @apply text-green-600 font-bold;
+}
+
+.unavailable {
+  @apply text-red-600 font-bold;
+}
+
+.nav-icon-btn {
+  @apply relative text-2xl cursor-pointer bg-transparent border-none;
+}
+
+.nav-icon-btn small {
+  @apply absolute -top-2 -right-3 bg-red-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center;
+}
+
+.category-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8;
+}
+
+.category-card {
+  @apply bg-gradient-to-br from-blue-600 to-purple-600 text-white rounded-3xl p-8 shadow-lg hover:-translate-y-2 transition;
+}
+
+.category-card h2 {
+  @apply text-2xl font-bold mb-3;
+}
+
+.category-card p {
+  @apply text-white;
+}
+
+.deal-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8;
+}
+
+.deal-card {
+  @apply bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 transition;
+}
+
+.deal-card img {
+  @apply w-full h-52 object-cover;
+}
+
+.deal-card h2 {
+  @apply text-xl font-bold p-4 pb-1;
+}
+
+.deal-card p {
+  @apply text-orange-600 font-bold px-4 pb-4;
+}
+
+.about-box {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-6 mt-8;
+}
+
+.about-box div {
+  @apply bg-blue-50 rounded-3xl p-6 shadow;
+}
+
+.about-box h2 {
+  @apply text-xl font-bold text-blue-700 mb-2;
+}
+
+.cart-list {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-6 mt-8;
+}
+
+.cart-item {
+  @apply flex items-center gap-5 bg-blue-50 p-5 rounded-3xl shadow;
+}
+
+.cart-item img {
+  @apply w-28 h-28 object-cover rounded-2xl;
+}
+
+.cart-item h2 {
+  @apply text-xl font-bold text-slate-900;
+}
+
+.card-buttons {
+  @apply flex gap-3 mb-3;
+}
+
+.like-btn {
+  @apply w-12 h-12 rounded-2xl border border-slate-200 hover:bg-red-50 hover:text-red-500 text-xl transition;
+}
+
+.cart-btn {
+  @apply flex-1 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl font-semibold transition;
+}
+
+.category-card {
+  @apply cursor-pointer;
+}
+
+.deal-card {
+  @apply cursor-pointer;
+}
+
+.cart-info {
+  @apply flex flex-col gap-2;
+}
+
+.remove-btn {
+  @apply bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-xl font-semibold transition w-fit;
+}
+
+.cart-item {
+  @apply hover:scale-[1.02] transition;
+}
